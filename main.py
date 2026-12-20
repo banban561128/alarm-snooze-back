@@ -1,4 +1,4 @@
-"""Not on the Back: Forty-seven throws are reported like a product test, and the deadpan conclusion lands on the last three words."""
+"""Not on the Back: Forty-seven throws are reported like a product test, and the deadpan conclusion lands on the last three words. Running this script validates the entry length and writes it to /output/entry.txt."""
 
 import os
 
